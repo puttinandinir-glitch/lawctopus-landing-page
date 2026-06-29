@@ -1,0 +1,301 @@
+@media (max-width: 1024px) {
+  .container {
+    width: 95%;
+  }
+
+  .join-grid,
+  .faculty-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .refund-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .career-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-school-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .school-stats {
+    width: 100%;
+  }
+
+  .guarantee-rules {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .navbar .container {
+    gap: 18px;
+  }
+
+  .nav-link {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 412px) {
+  .faculty-image {
+    width: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .benefit-content {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .benefit-item:nth-child(even),
+  .benefit-item:nth-child(odd) {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: sticky;
+    top: 0;
+  }
+
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px 0;
+    gap: 15px;
+  }
+
+  .course-date {
+    display: block;
+    margin-top: 8px;
+  }
+
+  .navbar {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .navbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .navbar .container {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 22px;
+    padding: 12px 15px;
+    width: max-content;
+  }
+
+  .nav-link {
+    white-space: nowrap;
+    font-size: 15px;
+  }
+
+  section {
+    scroll-margin-top: 150px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-info {
+    justify-content: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .join-grid,
+  .faculty-grid,
+  .eligibility-grid,
+  .team-grid,
+  .refund-steps,
+  .career-list {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    width: 140px;
+  }
+
+  .timeline-item {
+    padding: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .cta-box {
+    padding: 40px 25px;
+  }
+
+  .cta-box h2 {
+    font-size: 32px;
+  }
+
+  .questions-card {
+    padding: 40px 25px;
+  }
+
+  .guarantee-card {
+    padding: 40px 25px;
+  }
+
+  .benefit-content {
+    max-width: 100%;
+    flex: 1 1 100%;
+    padding: 24px;
+  }
+
+  .benefit-item:nth-child(odd),
+  .benefit-item:nth-child(even) {
+    justify-content: flex-start;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-column i {
+    width: auto;
+    margin-right: 8px;
+  }
+
+  .footer-logo {
+    margin: auto auto 20px;
+  }
+
+  .about-course,
+  .curriculum,
+  .faculty,
+  .career-support,
+  .course-benefits,
+  .final-cta,
+  .questions {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .course-date {
+    font-size: 14px;
+  }
+
+  .logo img {
+    height: 42px;
+  }
+
+  .navbar .container {
+    gap: 18px;
+    padding: 10px 15px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  section {
+    scroll-margin-top: 165px;
+  }
+
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn,
+  .hero-buttons .btn-outline {
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .header .btn {
+    width: auto;
+  }
+
+  .info-card {
+    width: 100%;
+  }
+
+  .course-card {
+    padding: 25px;
+  }
+
+  .cta-price {
+    font-size: 36px;
+  }
+
+  .old-price {
+    font-size: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .benefit-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .benefit-content {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .benefit-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+
+  .benefit-content h3 {
+    font-size: 22px;
+  }
+}
